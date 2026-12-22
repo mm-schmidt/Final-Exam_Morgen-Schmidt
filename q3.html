@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Where in the world is Rich</title>
+</head>
+
+<body>
+    <header>
+        <h1>Where in the world is Rich</h1>
+    </header>
+
+    <main>
+        <p>Rich was here</p>
+    </main>
+
+    <script>
+        class CurrentYear extends HTMLElement {
+            connectedCallback() {
+                this.textContent = new Date().getFullYear();
+            }
+        }
+
+        customElements.define("x-current-year", CurrentYear);
+    </script>
+
+    <footer>
+        <p>&copy; <x-current-year></x-current-year> Rich</p>
+    </footer>
+</body>
+
+</html>
