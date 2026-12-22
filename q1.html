@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Post action attribute</title>
+</head>
+
+<body>
+    <header>
+        <h1>Post action attribute</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>http://localhost:3002/send/</h2>
+            <p>
+                This form sends its POST request to port 3002 on the computer
+                running the browser. It can work during local development if a
+                server is running there, but it will not reach a server on the
+                GitHub Pages host. Visitors to a GitHub Pages site would send
+                the request to their own computers instead. Also, if the page
+                is served over HTTPS, browsers generally block this HTTP
+                destination as mixed content.
+            </p>
+        </section>
+
+        <section>
+            <h2>https://dry-bayou-18746.herokuapp.com/send/</h2>
+            <p>
+                This form targets a remote HTTPS server, so a page on GitHub
+                Pages can submit to it; GitHub Pages itself does not need to
+                process the form. It will work only if that Heroku app is still
+                available and its endpoint accepts the POST request. Because
+                both the page and destination use HTTPS, it avoids the
+                mixed-content problem of the localhost example.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>GitHub Pages hosts static files; form processing must be provided by a server.</p>
+    </footer>
+</body>
+
+</html>
