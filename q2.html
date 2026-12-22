@@ -2,13 +2,31 @@
 <html lang="en">
 
 <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+NZ+Guides&display=swap" rel="stylesheet">
     <style>
+        input::placeholder {
+            color: #999;
+            opacity: 1;
+        }
+
+        #answer {
+            color: red;
+            font-size: 2em;
+        }
+
+        .playwrite-nz-guides-regular {
+            font-family: "Playwrite NZ Guides", cursive;
+            font-weight: 400;
+            font-style: normal;
+        }
     </style>
 </head>
 
 <body>
     <h1>The magic 8 ball</h1>
-    <input /><br />
+    <input placeholder="ask me anything" /><br />
     <x-magic />
     <script>
         class Magic8Ball extends HTMLElement{
@@ -16,7 +34,7 @@
                 this.innerHTML = 
 `
     <button id="question">Ask</button>
-    <p id="answer"></p>
+    <p id="answer" class="playwrite-nz-guides-regular"></p>
 `
                 this.button = document.querySelector("#question");
                 this.button.addEventListener("click", ()=>{
