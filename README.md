@@ -1,6 +1,13 @@
 # UX220Final
 
+- [Question 1](q1.html)
+- [Question 2](q2.html)
+- [Question 3](q3.html)
+- [Question 4](q4.html)
+- [Question 5](q5.html)
+
 Each question is worth 5 points
+
 
 ## 1. Compare and contrast the following 2 forms:
 
